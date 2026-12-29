@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "forceUpdate": true,
+  "title": "New Update Available",
+  "changelog": "Initial release of Video Downloader by MINAR LABS.",
+  "apkUrl": "https://github.com/minarhossen15-pixel/video-downloader-app/releases/download/v1.0.0/VideoDownloader-v1.0.0-api36.apk"
+}
