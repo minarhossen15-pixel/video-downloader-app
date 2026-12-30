@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "forceUpdate": true,
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "forceUpdate": false,
   "title": "New Update Available",
-  "changelog": "Added Share-to-Download from YouTube/Facebook/TikTok/Instagram/X/Pinterest, WhatsApp & WA Business Status Saver, 1-second MINAR LABS launch animation, and Android Back button navigation fix.",
-  "apkUrl": "https://github.com/minarhossen15-pixel/video-downloader-app/releases/download/v1.2.0/Video-Downloader-v1.2.0.apk"
+  "changelog": "Fixed splash screen centering across all Android screens, added Cancel option to update dialog, and integrated lightweight Start.io ads.",
+  "apkUrl": "https://github.com/minarhossen15-pixel/video-downloader-app/releases/download/v1.2.1/Video-Downloader-v1.2.1.apk"
 }
