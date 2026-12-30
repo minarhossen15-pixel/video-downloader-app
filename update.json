@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.2.0",
   "forceUpdate": true,
   "title": "New Update Available",
-  "changelog": "What's New in v1.1.0:\n\u2022 Fixed YouTube (including Shorts) with HD 1080p/720p video+audio support\n\u2022 Fixed Facebook, Instagram, X (Twitter) & Pinterest downloads\n\u2022 New official package ID (com.minarlabs.videodownloader)\n\nImportant: Because the package name changed, this installs as a new app. Open the new app and tap 'Uninstall Old App' to remove the old v1.0.0 cleanly.",
-  "apkUrl": "https://github.com/minarhossen15-pixel/video-downloader-app/releases/download/v1.1.0/VideoDownloader-v1.1.0-api36.apk"
+  "changelog": "Added Share-to-Download from YouTube/Facebook/TikTok/Instagram/X/Pinterest, WhatsApp & WA Business Status Saver, 1-second MINAR LABS launch animation, and Android Back button navigation fix.",
+  "apkUrl": "https://github.com/minarhossen15-pixel/video-downloader-app/releases/download/v1.2.0/Video-Downloader-v1.2.0.apk"
 }
